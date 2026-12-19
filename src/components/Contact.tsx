@@ -7,7 +7,7 @@ import { GithubIcon, LinkedinIcon, XIcon } from './Icons';
 import MagneticWrapper from './MagneticWrapper';
 
 const socialLinks = [
-  { icon: GithubIcon, href: 'https://github.com/NovaSyntax753', label: 'GitHub' },
+  { icon: GithubIcon, href: 'https://github.com/TejasDhok28', label: 'GitHub' },
   { icon: LinkedinIcon, href: 'https://www.linkedin.com/in/tejas-dhok-329983371/', label: 'LinkedIn' },
   { icon: XIcon, href: 'https://x.com/TejasDhok28', label: 'X (Twitter)' },
 ];

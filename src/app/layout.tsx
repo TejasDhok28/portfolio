@@ -108,7 +108,7 @@ export default function RootLayout({
                 name: "QuickFusion Innovations",
               },
               sameAs: [
-                "https://github.com/NovaSyntax753",
+                "https://github.com/TejasDhok28",
                 "https://www.linkedin.com/in/tejas-dhok-329983371/",
               ],
               knowsAbout: [

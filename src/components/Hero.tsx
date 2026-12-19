@@ -152,7 +152,7 @@ export default function Hero() {
             className="flex gap-6 items-center justify-center lg:justify-start"
           >
             {[
-              { icon: GithubIcon, href: "https://github.com/NovaSyntax753" },
+              { icon: GithubIcon, href: "https://github.com/TejasDhok28" },
               { icon: LinkedinIcon, href: "https://www.linkedin.com/in/tejas-dhok-329983371/" },
               { icon: XIcon, href: "https://x.com/TejasDhok28" },
             ].map((social, i) => (
